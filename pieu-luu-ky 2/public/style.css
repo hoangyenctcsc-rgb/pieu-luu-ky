@@ -1,0 +1,65 @@
+:root{--teal:#1f8f7b;--teal-dk:#0f5f55;--mist:#e6f4ea;--yellow:#f7e56b;--red:#b3141c;--orange:#c8531b;--cream:#fff8d8;--ink:#16302b;
+--display:"Baloo 2","Be Vietnam Pro",system-ui,sans-serif;--body:"Be Vietnam Pro",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font:400 16px/1.7 var(--body);color:var(--ink);background:var(--mist)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:20px;padding:10px 20px;background:var(--teal-dk);color:var(--cream)}
+.brand{font:800 1.5rem/1 var(--display);color:var(--yellow);text-decoration:none}
+.top nav{display:flex;gap:18px;margin-left:auto;font-size:.95rem}
+.top nav a{text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+.top nav a:hover{border-color:var(--yellow)}
+
+.hero{background:var(--teal);color:var(--cream);padding-bottom:40px}
+.hero img{display:block;width:min(100%,560px);margin:0 auto;aspect-ratio:1;object-fit:cover}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.2}
+h1{font-size:clamp(1.9rem,5vw,2.8rem);color:var(--yellow);margin:24px 0 12px}
+.hero p{margin:0 0 14px}
+
+.shop{padding:48px 0}
+h2{font-size:2.2rem;color:var(--red);margin:0 0 4px}
+.lead{font:700 1.15rem var(--body);color:var(--teal-dk);margin-top:0}
+h3{font-size:1.5rem;color:var(--teal-dk);margin:32px 0 10px}
+
+.versions{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.ver{background:var(--cream);border:3px solid var(--red);border-radius:18px;padding:0 0 14px;overflow:hidden}
+.ver.special{border-color:var(--orange);box-shadow:0 0 0 4px var(--yellow)}
+.ver h4{font-size:1.25rem;margin:12px 14px 2px;color:var(--ink)}
+.ver p{margin:6px 14px 0;font-size:.92rem;line-height:1.6}
+.tag{display:inline-block;margin:0 14px;font-size:.8rem;font-weight:700;color:var(--teal-dk)}
+.tag.hot{color:var(--red)}
+.art{aspect-ratio:4/3;display:grid;place-items:center;font:800 1.8rem/1 var(--display);color:var(--cream);
+ background:linear-gradient(135deg,transparent 46%,rgba(255,255,255,.25) 46% 54%,transparent 54%) 0 0/36px 36px,var(--c)}
+.art img{width:100%;height:100%;object-fit:cover}
+.tone-teal{--c:var(--teal)}.tone-red{--c:var(--red)}.tone-orange{--c:var(--orange)}
+.incl{padding-left:20px}.incl li{margin-bottom:6px}
+
+.order{margin-top:40px;background:var(--cream);border:3px solid var(--red);border-radius:18px;padding:8px 22px 24px}
+.order h3{margin-top:16px}
+.buy{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.price{font:800 1.3rem var(--display);color:var(--red)}
+.qty{display:flex;align-items:center;gap:12px;font-size:1.1rem}
+.step{width:38px;height:38px;border-radius:50%;border:2px solid var(--red);background:#fff;color:var(--red);font:800 1.3rem/1 var(--body);cursor:pointer}
+.sum{font-size:1.1rem;border-top:1px dashed var(--red);padding-top:10px}
+form{display:grid;gap:14px}
+label{display:grid;gap:4px;font-weight:500}
+input:not([type=checkbox]),textarea{font:inherit;padding:10px 12px;border:2px solid var(--teal-dk);border-radius:10px;background:#fff}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:.92rem}
+.check input{margin-top:6px;accent-color:var(--red)}
+.error{color:var(--red);font-weight:700;margin:0;min-height:1.4em}
+.btn{border:0;cursor:pointer;background:var(--red);color:var(--cream);font:700 1rem var(--body);padding:12px 20px;border-radius:999px}
+.btn:hover{background:var(--orange)}.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn.big{width:100%;padding:14px;font-size:1.05rem}
+.paybox{margin-top:22px;background:var(--yellow);border:3px solid var(--red);border-radius:14px;padding:14px 18px}
+.paybox h4{margin:0 0 4px;font-size:1.25rem;color:var(--red)}
+.paybox dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:10px 0 0}
+.paybox dt{opacity:.8}.paybox dd{margin:0;font-weight:700;word-break:break-all}
+
+.event{background:var(--teal);color:var(--cream);padding:56px 0;text-align:center}
+.event h2{color:var(--yellow)}
+.pending{border:3px dashed var(--yellow);border-radius:18px;padding:28px 20px;margin:12px 0 0}
+footer{text-align:center;font-size:.85rem;padding:20px;color:var(--teal-dk)}
+@media (max-width:560px){.top nav{gap:12px;font-size:.85rem}.brand{font-size:1.2rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
