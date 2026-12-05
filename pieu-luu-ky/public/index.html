@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merchandise — Quà lưu niệm | Piêu Lưu Ký</title>
+<meta name="description" content="Bộ sưu tập quà lưu niệm Piêu Lưu Ký: túi tote, áo thun, postcard và combo tiết kiệm.">
+<meta property="og:image" content="/assets/kv.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/">Piêu Lưu Ký</a>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Hoạt động</a>
+    <a href="/" aria-current="page">Merchandise</a>
+    <a href="#">Về chúng tôi</a>
+  </nav>
+  <a class="cartlink" href="#checkout" aria-label="Giỏ hàng">Giỏ hàng <b id="cartCount">0</b></a>
+</header>
+
+<section class="hero">
+  <img src="assets/kv.jpg" alt="Piêu Lưu Ký — chữ vàng viền đỏ trên nền núi và ruộng bậc thang">
+  <h1>Quà lưu niệm Piêu Lưu Ký</h1>
+  <p>Mang một mảnh núi rừng về nhà.</p>
+</section>
+
+<main>
+  <section>
+    <div class="row-head"><h2>Sản phẩm lẻ</h2><span class="hint">Vuốt ngang để xem thêm</span></div>
+    <div class="rail" id="products"></div>
+  </section>
+
+  <section>
+    <div class="row-head"><h2>Combo tiết kiệm</h2><span class="hint">Vuốt ngang để xem thêm</span></div>
+    <div class="rail" id="combos"></div>
+  </section>
+
+  <section id="checkout" class="checkout">
+    <h2>Giỏ hàng và thanh toán</h2>
+    <ul id="cartList" class="cartlist"><li class="empty">Bạn chưa chọn món nào. Bấm “Thêm” ở sản phẩm bên trên.</li></ul>
+
+    <form id="orderForm" novalidate>
+      <label>Họ và tên<input name="name" autocomplete="name" required></label>
+      <label>Số điện thoại<input name="phone" inputmode="numeric" maxlength="10" autocomplete="tel" required></label>
+      <label>Địa chỉ nhận hàng<input name="address" autocomplete="street-address" required></label>
+      <label>Ghi chú<textarea name="note" rows="2"></textarea></label>
+      <label class="check"><input type="checkbox" id="agree"> Tôi đã đọc và đồng ý với sản phẩm, giá và số lượng ở trên, và thông tin cá nhân là đúng.</label>
+      <p id="formError" class="error" role="alert"></p>
+      <button class="btn big" id="submitBtn" type="submit">Xác nhận và tạo đơn hàng</button>
+    </form>
+
+    <div id="payBox" class="paybox" hidden>
+      <h3>Đơn hàng <span id="payCode"></span> đã được tạo</h3>
+      <p>Chuyển khoản đúng số tiền và nội dung dưới đây để Ban Tổ Chức đối soát đơn.</p>
+      <dl>
+        <dt>Ngân hàng</dt><dd id="bankName"></dd>
+        <dt>Số tài khoản</dt><dd id="bankAcc"></dd>
+        <dt>Chủ tài khoản</dt><dd id="bankOwner"></dd>
+        <dt>Số tiền</dt><dd id="payAmount"></dd>
+        <dt>Nội dung</dt><dd id="payNote"></dd>
+      </dl>
+    </div>
+    <p class="help">Cần hỗ trợ khi mua hàng? Nhắn tin cho fanpage Piêu Lưu Ký (thay bằng link fanpage của bạn).</p>
+  </section>
+</main>
+
+<div class="bar" id="bar">
+  <span><b id="barQty">0</b> món · <b id="barTotal">0 ₫</b></span>
+  <a class="btn" href="#checkout">Xem giỏ hàng và thanh toán</a>
+</div>
+
+<footer><p>© Piêu Lưu Ký</p></footer>
+<script src="app.js"></script>
+</body>
+</html>

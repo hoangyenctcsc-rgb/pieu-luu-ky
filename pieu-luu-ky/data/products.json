@@ -1,0 +1,13 @@
+{
+  "products": [
+    { "id": "tote", "name": "Túi Tote Piêu", "desc": "Vải canvas dày, in họa tiết thổ cẩm.", "price": 120000, "image": "", "tone": "teal" },
+    { "id": "tee", "name": "Áo Thun Lưu Ký", "desc": "Cotton 100%, in logo Piêu Lưu Ký.", "price": 220000, "image": "", "tone": "red" },
+    { "id": "postcard", "name": "Bộ Postcard Ruộng Bậc Thang", "desc": "6 tấm postcard minh họa núi và mây.", "price": 60000, "image": "", "tone": "yellow" },
+    { "id": "sticker", "name": "Set Sticker Thổ Cẩm", "desc": "10 sticker chống nước.", "price": 45000, "image": "", "tone": "orange" },
+    { "id": "keychain", "name": "Móc Khóa Hoa Văn", "desc": "Móc khóa acrylic hai mặt.", "price": 55000, "image": "", "tone": "teal" }
+  ],
+  "combos": [
+    { "id": "combo-dichoi", "name": "Combo Đi Chơi", "desc": "Túi Tote + Bộ Postcard + Set Sticker.", "price": 195000, "tone": "yellow" },
+    { "id": "combo-tronbo", "name": "Combo Trọn Bộ", "desc": "Cả 5 món, tiết kiệm nhất.", "price": 420000, "tone": "red" }
+  ]
+}
