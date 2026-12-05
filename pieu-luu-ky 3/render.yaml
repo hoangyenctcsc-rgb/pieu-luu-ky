@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: pieu-luu-ky
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ADMIN_KEY
+        generateValue: true
+      - key: BANK_NAME
+        value: "Tên ngân hàng"
+      - key: BANK_ACCOUNT
+        value: "0000000000"
+      - key: BANK_OWNER
+        value: "TEN CHU TAI KHOAN"
